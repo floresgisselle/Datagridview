@@ -1,0 +1,10 @@
+D:\ITEC\I parcial\Programacion\Datagridview\Datagridview\bin\Debug\Datagridview.exe.config
+D:\ITEC\I parcial\Programacion\Datagridview\Datagridview\bin\Debug\Datagridview.exe
+D:\ITEC\I parcial\Programacion\Datagridview\Datagridview\bin\Debug\Datagridview.pdb
+D:\ITEC\I parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.csproj.AssemblyReference.cache
+D:\ITEC\I parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.Form1.resources
+D:\ITEC\I parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.Properties.Resources.resources
+D:\ITEC\I parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.csproj.GenerateResource.cache
+D:\ITEC\I parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.csproj.CoreCompileInputs.cache
+D:\ITEC\I parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.exe
+D:\ITEC\I parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.pdb
